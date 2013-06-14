@@ -1,1 +1,0 @@
-Welcome to the twitter-api-php wiki!
