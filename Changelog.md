@@ -1,3 +1,7 @@
+#### All Commits
+You can see a list of all commits [here](https://github.com/J7mbo/twitter-api-php/commits/master)
+
+#### Individual Changes
 17/06/2013 - [Commit](https://github.com/J7mbo/twitter-api-php/commit/ece2d60a49850c34d45075788aa8bc4740ef2b30)
 Fixed issue with posting tweets starting with @ symbol.
 
