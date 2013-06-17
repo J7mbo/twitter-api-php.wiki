@@ -29,6 +29,20 @@ Searching global tweets for a hashtag - [Documentation Link](https://dev.twitter
                        ->performRequest();
     var_dump(json_decode($response));
 
+Searching using a geocode - [Documentation Link](https://dev.twitter.com/docs/api/1.1/get/search/tweets)
+-
+
+    $url = 'https://api.twitter.com/1.1/search/tweets.json';
+    $requestMethod = 'GET';
+
+    $getfield = '?q=test&geocode=37.781157,-122.398720,1mi&count=100";';
+
+    $twitter = new TwitterAPIExchange($settings);
+    $response =  $twitter->setGetfield($getfield)
+                         ->buildOauth($url, $requestMethod)
+                         ->performRequest();
+    var_dump(json_decode($response));
+
 Advanced Examples
 =
 
