@@ -6,4 +6,4 @@ You can see a list of all commits [here](https://github.com/J7mbo/twitter-api-ph
 Fixed issue with posting tweets starting with @ symbol.
 
 14/06/2013 - [Commit](https://github.com/J7mbo/twitter-api-php/commit/5c2b97e402d04114ca3be6a793eebcd8521d76a5)
-Fixed issue to automatically encode commas (geo queries), hashes (hashtags), pluses (+OR+ queries) and colons (:from queries). You no longer to encode these yourselves when coding `$getfield = '?q=#hashtag'`.
+Fixed issue to automatically encode commas (geo queries), hashes (hashtags), pluses (+OR+ queries) and colons (:from queries). You no longer have to encode these characters yourself when coding `$getfield = '?q=#hashtag'`.
