@@ -3,7 +3,7 @@ The following are example requests to make, assuming you have set up your settin
 Basic Examples
 =
 
-Getting a user's tweets - [Documentation Link](https://dev.twitter.com/docs/api/1.1/get/search/tweets)
+Get a user's tweets - [Documentation Link](https://dev.twitter.com/docs/api/1.1/get/search/tweets)
 --
 
     $url = 'https://api.twitter.com/1.1/statuses/user_timeline.json';
@@ -16,7 +16,7 @@ Getting a user's tweets - [Documentation Link](https://dev.twitter.com/docs/api/
                         ->performRequest();
     var_dump(json_decode($response));
 
-Searching global tweets for a hashtag - [Documentation Link](https://dev.twitter.com/docs/api/1.1/get/search/tweets)
+Search global tweets for a hashtag - [Documentation Link](https://dev.twitter.com/docs/api/1.1/get/search/tweets)
 -
 
     $url = 'https://api.twitter.com/1.1/search/tweets.json';
@@ -27,6 +27,19 @@ Searching global tweets for a hashtag - [Documentation Link](https://dev.twitter
     $response = $twitter->setGetfield($getfield)
                         ->buildOauth($url, $requestMethod)
                        ->performRequest();
+    var_dump(json_decode($response));
+
+Delete a tweet [Documentation Link](https://dev.twitter.com/docs/api/1.1/post/statuses/destroy/%3Aid)
+-
+
+    $url = 'https://api.twitter.com/1.1/statuses/destroy/YOURIDHERE.json';
+    $postfields = array('id' => 'YOURIDHERE');
+    $requestMethod = 'POST';
+
+    $twitter = new TwitterAPIExchange($settings);
+    $response =  $twitter->buildOauth($url, $requestMethod)
+                     ->setPostfields($postfields)
+                     ->performRequest();
     var_dump(json_decode($response));
 
 Searching using a geocode - [Documentation Link](https://dev.twitter.com/docs/api/1.1/get/search/tweets)
@@ -46,7 +59,7 @@ Searching using a geocode - [Documentation Link](https://dev.twitter.com/docs/ap
 Advanced Examples
 =
 
-Searching for multiple hashtags from multiple users - [Query Documentation Link](https://dev.twitter.com/docs/using-search)
+Search for multiple users, multiple hashtags - [Documentation Link](https://dev.twitter.com/docs/using-search)
 -
 
     $url = 'https://api.twitter.com/1.1/search/tweets.json';
