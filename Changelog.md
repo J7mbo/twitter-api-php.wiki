@@ -3,7 +3,7 @@ You can see a list of all commits [here](https://github.com/J7mbo/twitter-api-ph
 
 #### Individual Changes
 19/06/2013 - [Commit](https://github.com/J7mbo/twitter-api-php/commit/b8cf4c19f720cc87491252b3d029b70b134261a9)
-Prepend a null value instad of a space for @mentions due to cURL limitation (fixed in PHP 5.5, see [CURL_SETOPT](http://www.php.net/manual/en/function.curl-setopt.php)).
+Prepend null value instead of space for @mentions due to cURL limitation (fixed in PHP 5.5, see [CURL_POSTFIELDS](http://www.php.net/manual/en/function.curl-setopt.php)).
 
 17/06/2013 - [Commit](https://github.com/J7mbo/twitter-api-php/commit/ece2d60a49850c34d45075788aa8bc4740ef2b30)
 Fixed issue with posting tweets starting with @ symbol.
