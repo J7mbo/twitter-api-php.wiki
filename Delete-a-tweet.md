@@ -12,4 +12,6 @@
 
 Resource URL: `$url = "https://api.twitter.com/1.1/statuses/destroy/:id.json";`
 
+Request Method: `$requestMethod = "POST";`
+
 POST Fields: `$postfields = array('id' => 12345, 'trim_user' => true);`
