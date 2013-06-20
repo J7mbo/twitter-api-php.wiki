@@ -20,4 +20,6 @@
 
 Resource URL: `$url = "https://api.twitter.com/1.1/statuses/user_timeline.json";`
 
+Request Method: `$requestMethod = "GET";`
+
 GET Field: `$getfield = '?screen_name=SCREEN-NAME-HERE&count=3';`
