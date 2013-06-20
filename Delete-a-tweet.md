@@ -6,7 +6,7 @@
 
 `?id=12345` - Delete a tweet with the id 12345
 
-`?trim_user=true` - Trim the response to include only tweets, and the user ID for each tweet
+`&trim_user=true` - Trim the response to include only tweets, and the user ID for each tweet
 
 ####Usage
 
