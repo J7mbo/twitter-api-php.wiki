@@ -2,6 +2,9 @@
 You can see a list of all commits [here](https://github.com/J7mbo/twitter-api-php/commits/master)
 
 #### Individual Changes
+09/07/2013 - [Commit](https://github.com/J7mbo/twitter-api-php/commit/a31eca4ae5740061f9140d3c25ca360e108204b4)
+Removed `CURLOPT_SSL_VERIFYPEER => false` from cURL options to prevent MitM attacks.
+
 19/06/2013 - [Commit](https://github.com/J7mbo/twitter-api-php/commit/b8cf4c19f720cc87491252b3d029b70b134261a9)
 Prepend null value instead of space for @mentions due to cURL limitation (fixed in PHP 5.5, see [CURL_POSTFIELDS](http://www.php.net/manual/en/function.curl-setopt.php)).
 
