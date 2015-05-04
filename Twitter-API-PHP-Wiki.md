@@ -66,7 +66,7 @@ Official documentation: https://dev.twitter.com/docs/api/1.1/get/search/tweets
 $url = 'https://api.twitter.com/1.1/search/tweets.json';
 $requestMethod = 'GET';
 
-$getfield = '?q=test&geocode=37.781157,-122.398720,1mi&count=100";';
+$getfield = '?q=test&geocode=37.781157,-122.398720,1mi&count=100';
 
 $twitter = new TwitterAPIExchange($settings);
 $response =  $twitter->setGetfield($getfield)
