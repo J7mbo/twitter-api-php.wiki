@@ -6,7 +6,7 @@ Basic Examples
 Get a user's tweets
 -------------------
 
-Official documentation: https://dev.twitter.com/docs/api/1.1/get/search/tweets
+Official documentation: https://dev.twitter.com/rest/reference/get/statuses/user_timeline
 
 ```php
 $url = 'https://api.twitter.com/1.1/statuses/user_timeline.json';
