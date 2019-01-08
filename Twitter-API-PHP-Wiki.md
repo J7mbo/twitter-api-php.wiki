@@ -6,7 +6,7 @@ Basic Examples
 Get a user's tweets
 -------------------
 
-Official documentation: https://dev.twitter.com/rest/reference/get/statuses/user_timeline
+Official documentation: https://developer.twitter.com/en/docs/tweets/timelines/api-reference/get-statuses-user_timeline
 
 ```php
 $url = 'https://api.twitter.com/1.1/statuses/user_timeline.json';
@@ -24,7 +24,7 @@ var_dump(json_decode($response));
 Search global tweets for a hashtag
 ----------------------------------
 
-Official documentation: https://dev.twitter.com/docs/api/1.1/get/search/tweets
+Official documentation: https://developer.twitter.com/en/docs/tweets/search/api-reference/get-search-tweets
 
 ```php
 $url = 'https://api.twitter.com/1.1/search/tweets.json';
@@ -42,7 +42,7 @@ var_dump(json_decode($response));
 Delete a tweet
 --------------
 
-Official documentation: https://dev.twitter.com/docs/api/1.1/post/statuses/destroy/%3Aid
+Official documentation: https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/post-statuses-destroy-id
 
 ```php
 $url = 'https://api.twitter.com/1.1/statuses/destroy/YOURIDHERE.json';
@@ -60,7 +60,7 @@ var_dump(json_decode($response));
 Searching using a geocode
 -------------------------
 
-Official documentation: https://dev.twitter.com/docs/api/1.1/get/search/tweets
+Official documentation: https://developer.twitter.com/en/docs/tweets/search/api-reference/get-search-tweets
 
 ```php
 $url = 'https://api.twitter.com/1.1/search/tweets.json';
@@ -82,7 +82,7 @@ Advanced Examples
 Search for multiple users, multiple hashtags
 --------------------------------------------
 
-Official documentation: https://dev.twitter.com/docs/using-search
+Official documentation: https://developer.twitter.com/en/docs/tweets/search/guides/standard-operators
 
 ```php
 $url = 'https://api.twitter.com/1.1/search/tweets.json';
