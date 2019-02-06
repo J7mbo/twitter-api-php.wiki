@@ -2,7 +2,7 @@
 
 [Documentation](https://dev.twitter.com/docs/api/1.1/get/statuses/user_timeline)
 
-####Parameters
+#### Parameters
 
 `?user_id=USER-ID-HERE` - Get a user's tweets according to their unique ID
 
@@ -16,7 +16,7 @@
 
 `&include_rts=false` - Remove all of the retweets of the user's tweets from the response
 
-####Usage
+#### Usage
 
 Resource URL: `$url = "https://api.twitter.com/1.1/statuses/user_timeline.json";`
 
