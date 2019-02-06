@@ -1,6 +1,6 @@
 > Returns a collection of the most recent Tweets posted by the user indicated by the screen_name or user_id parameters.
 
-[Documentation](https://dev.twitter.com/docs/api/1.1/get/statuses/user_timeline)
+[Documentation](https://developer.twitter.com/en/docs/tweets/timelines/api-reference/get-statuses-user_timeline.html)
 
 #### Parameters
 
